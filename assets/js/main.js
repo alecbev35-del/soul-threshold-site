@@ -2,6 +2,14 @@
    SOUL THRESHOLD — Main JavaScript
    ═══════════════════════════════════════════════════════════════════════ */
 
+/* Resolve the current note slug from either ?post= or a /blog/<slug> clean URL. */
+function getNoteSlug() {
+  const fromQuery = new URLSearchParams(window.location.search).get('post');
+  if (fromQuery) return fromQuery;
+  const fromPath = window.location.pathname.match(/^\/blog\/(.+?)\/?$/);
+  return fromPath ? decodeURIComponent(fromPath[1]) : null;
+}
+
 document.addEventListener('DOMContentLoaded', () => {
   initNavigation();
   initNavScrollEffect();
@@ -17,7 +25,7 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   // Sanctuary Notes: show either archive or single note
-  const noteSlug = new URLSearchParams(window.location.search).get('post');
+  const noteSlug = getNoteSlug();
   if (noteSlug && document.getElementById('note-content')) {
     const archive = document.getElementById('notes-archive');
     const header = document.getElementById('notes-header');
@@ -401,7 +409,7 @@ async function initSingleNote() {
   const container = document.getElementById('note-content');
   if (!container) return;
 
-  const slug = new URLSearchParams(window.location.search).get('post');
+  const slug = getNoteSlug();
   if (!slug) return;
 
   container.innerHTML = '<div class="loading-indicator"><span class="dot"></span><span class="dot"></span><span class="dot"></span></div>';

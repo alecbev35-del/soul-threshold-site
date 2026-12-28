@@ -6,7 +6,7 @@
       "section": "the-stirring",
       "date": "2025-01-15",
       "closing_line": "You don't have to be ready. You just have to be willing.",
-      "slug": "001-crossing-the-threshold",
+      "slug": "when-the-path-lightens",
       "file": "001-crossing-the-threshold.md"
     },
     {
@@ -15,8 +15,17 @@
       "section": "the-stirring",
       "date": "2026-04-07",
       "closing_line": "You were never standing on solid ground to begin with.",
-      "slug": "002-the-sand-beneath-our-feet",
+      "slug": "when-the-path-lightens",
       "file": "002-the-sand-beneath-our-feet.md"
+    },
+    {
+      "note_number": "003",
+      "title": "When the Path Lightens",
+      "section": "the-return",
+      "date": "2026-12-28",
+      "closing_line": "*The flow is where you will find your peace. Just breathe, and let go.*",
+      "slug": "when-the-path-lightens",
+      "file": "003-when-the-path-lightens.md"
     }
   ]
 }
